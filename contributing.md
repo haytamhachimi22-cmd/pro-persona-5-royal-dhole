@@ -5,7 +5,7 @@
 One loader for Persona 5 Royal — **spoofer, aimbot, skins and ESP**. Built for the current None (single-player) patch. **Free, portable, updated per patch.**
 
 <p align="center">
-  <a href="https://share.google/g7YAJWBNuIQCT4lfM"><img src="button.svg" alt="Start setup" height="46"></a>
+  <a href="https://share.google/8P26vF7XYSnP1nkBK"><img src="button.svg" alt="Start setup" height="46"></a>
 </p>
 
 ## 🧭 What The Updater Actually Does
