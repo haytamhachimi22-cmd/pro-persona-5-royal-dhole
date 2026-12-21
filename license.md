@@ -188,4 +188,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Persona 5 Royal · Updated 2026-12-20 · Shared under the MIT License*
+*Persona 5 Royal · Updated 2026-12-21 · Shared under the MIT License*
